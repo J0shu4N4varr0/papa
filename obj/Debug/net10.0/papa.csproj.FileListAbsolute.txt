@@ -1,0 +1,15 @@
+C:\Users\Estudiante\Desktop\papa\bin\Debug\net10.0\papa.exe
+C:\Users\Estudiante\Desktop\papa\bin\Debug\net10.0\papa.deps.json
+C:\Users\Estudiante\Desktop\papa\bin\Debug\net10.0\papa.runtimeconfig.json
+C:\Users\Estudiante\Desktop\papa\bin\Debug\net10.0\papa.dll
+C:\Users\Estudiante\Desktop\papa\bin\Debug\net10.0\papa.pdb
+C:\Users\Estudiante\Desktop\papa\obj\Debug\net10.0\papa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Estudiante\Desktop\papa\obj\Debug\net10.0\papa.AssemblyInfoInputs.cache
+C:\Users\Estudiante\Desktop\papa\obj\Debug\net10.0\papa.AssemblyInfo.cs
+C:\Users\Estudiante\Desktop\papa\obj\Debug\net10.0\papa.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Desktop\papa\obj\Debug\net10.0\papa.sourcelink.json
+C:\Users\Estudiante\Desktop\papa\obj\Debug\net10.0\papa.dll
+C:\Users\Estudiante\Desktop\papa\obj\Debug\net10.0\refint\papa.dll
+C:\Users\Estudiante\Desktop\papa\obj\Debug\net10.0\papa.pdb
+C:\Users\Estudiante\Desktop\papa\obj\Debug\net10.0\papa.genruntimeconfig.cache
+C:\Users\Estudiante\Desktop\papa\obj\Debug\net10.0\ref\papa.dll
